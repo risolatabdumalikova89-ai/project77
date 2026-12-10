@@ -1,154 +1,237 @@
-/* Green color palette & base styles */
+
 * {
-    box-sizing: border-box;
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
 }
 
 body {
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    background-color: #e8f5e9; /* Light green background */
-    color: #1b5e20;
-    line-height: 1.6;
-    padding: 20px;
+    font-family: Arial, sans-serif;
+    background: #0b1020;
+    color: white;
 }
 
 header {
-    background-color: #1b5e20; /* Dark green header */
-    color: #ffffff;
-    text-align: center;
-    padding: 25px 15px;
-    border-radius: 10px;
-    margin-bottom: 25px;
-    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-}
-
-header h1 {
-    font-size: 2rem;
-    letter-spacing: 1px;
-}
-
-/* Cards layout with flex, flex-wrap, and gap */
-.container {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 20px;
-    max-width: 1200px;
-    margin: 0 auto;
-}
-
-.card {
-    background-color: #ffffff;
-    border-radius: 10px;
-    padding: 20px;
-    flex: 1 1 320px;
-    box-shadow: 0 4px 8px rgba(27, 94, 32, 0.1);
-    border-top: 5px solid #2e7d32;
-}
-
-.card h2 {
-    color: #1b5e20;
-    margin-bottom: 15px;
-    border-bottom: 2px solid #c8e6c9;
-    padding-bottom: 8px;
-}
-
-/* Table Styling */
-table {
     width: 100%;
-    border-collapse: collapse;
-}
-
-th, td {
-    text-align: left;
-    padding: 10px;
-    border-bottom: 1px solid #c8e6c9;
-}
-
-th {
-    background-color: #2e7d32;
-    color: #ffffff;
-}
-
-tr:nth-child(even) {
-    background-color: #f1f8e9;
-}
-
-/* Useful Tips List Styling */
-ul.tips-list {
-    list-style-type: square;
-    padding-left: 20px;
-}
-
-ul.tips-list li {
-    margin-bottom: 12px;
-    color: #2e7d32;
-    font-weight: 500;
-}
-
-/* Form Styling */
-form {
+    padding: 22px 8%;
     display: flex;
-    flex-direction: column;
-    gap: 12px;
+    justify-content: space-between;
+    align-items: center;
+    background: #10172a;
+    position: sticky;
+    top: 0;
+    z-index: 100;
 }
 
-label {
-    font-weight: 600;
-    color: #1b5e20;
+.logo {
+    color: white;
+    font-size: 28px;
+    font-weight: bold;
+    text-decoration: none;
 }
 
-input[type="date"],
-input[type="number"],
-textarea {
-    width: 100%;
-    padding: 10px;
-    border: 1px solid #81c784;
-    border-radius: 6px;
-    font-size: 1rem;
-    background-color: #f9fbe7;
+.logo span,
+h1 span,
+h2 span {
+    color: #a78bfa;
 }
 
-.checkbox-group {
-    display: flex;
-    flex-direction: column;
-    gap: 6px;
-    background-color: #f1f8e9;
-    padding: 10px;
-    border-radius: 6px;
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 22px;
+    font-size: 14px;
+    transition: 0.3s;
 }
 
-.checkbox-group label {
-    font-weight: normal;
+nav a:hover {
+    color: #a78bfa;
+}
+
+.home {
+    min-height: 90vh;
     display: flex;
     align-items: center;
-    gap: 8px;
-    cursor: pointer;
+    justify-content: space-between;
+    padding: 70px 12%;
 }
 
-button {
-    background-color: #1b5e20;
-    color: #ffffff;
-    border: none;
-    padding: 12px;
-    font-size: 1rem;
+.home-content {
+    max-width: 580px;
+}
+
+.hello {
+    color: #a78bfa;
+    letter-spacing: 3px;
+    font-size: 12px;
+    margin-bottom: 20px;
+}
+
+.home h1 {
+    font-size: 65px;
+    margin-bottom: 15px;
+}
+
+.home h2 {
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.home-content > p:not(.hello) {
+    color: #cbd5e1;
+    line-height: 1.8;
+}
+
+.btn {
+    display: inline-block;
+    background: #8b5cf6;
+    color: white;
+    text-decoration: none;
+    padding: 14px 28px;
+    border-radius: 30px;
+    margin-top: 25px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #6d28d9;
+    transform: translateY(-4px);
+}
+
+.profile {
+    width: 260px;
+    height: 260px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #8b5cf6, #38bdf8);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 0 60px #8b5cf6;
+}
+
+.circle {
+    width: 230px;
+    height: 230px;
+    background: #10172a;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 100px;
+    color: #a78bfa;
     font-weight: bold;
-    border-radius: 6px;
-    cursor: pointer;
-    transition: background-color 0.3s ease;
 }
 
-button:hover {
-    background-color: #2e7d32;
+.section {
+    padding: 90px 10%;
+    text-align: center;
 }
 
-/* Media query for single column on mobile */
-@media (max-width: 768px) {
-    .container {
+.section h2 {
+    font-size: 38px;
+    margin-bottom: 35px;
+}
+
+.description {
+    max-width: 750px;
+    margin: auto;
+    line-height: 2;
+    color: #cbd5e1;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+.skill, .project {
+    background: #151f35;
+    padding: 30px;
+    border-radius: 15px;
+    width: 230px;
+    border: 1px solid #26334d;
+    transition: 0.3s;
+}
+
+.skill:hover, .project:hover {
+    transform: translateY(-10px);
+    border-color: #a78bfa;
+}
+
+.skill h3, .project h3 {
+    color: #a78bfa;
+    margin-bottom: 15px;
+}
+
+.skill p, .project p {
+    color: #cbd5e1;
+    line-height: 1.7;
+    font-size: 14px;
+}
+
+.project a {
+    display: inline-block;
+    color: #38bdf8;
+    text-decoration: none;
+    margin-top: 20px;
+}
+
+.contact {
+    margin-top: 25px;
+    line-height: 2.5;
+    color: #cbd5e1;
+}
+
+footer {
+    text-align: center;
+    background: #10172a;
+    padding: 25px;
+    color: #94a3b8;
+    line-height: 2;
+}
+
+@media(max-width: 768px) {
+    header {
         flex-direction: column;
+        gap: 20px;
     }
 
-    .card {
-        flex: 1 1 100%;
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0;
+    }
+
+    .home {
+        flex-direction: column-reverse;
+        text-align: center;
+        gap: 50px;
+    }
+
+    .home h1 {
+        font-size: 45px;
+    }
+
+    .profile {
+        width: 200px;
+        height: 200px;
+    }
+
+    .circle {
+        width: 175px;
+        height: 175px;
+        font-size: 75px;
+    }
+
+    .section {
+        padding: 60px 6%;
     }
 }
