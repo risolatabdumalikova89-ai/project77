@@ -1,0 +1,33 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Son topish o'yini</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game">
+        <h1>🎮 Son topish o'yini</h1>
+        <p>Men 1 dan 100 gacha son o'yladim.</p>
+        <p>Uni topa olasanmi?</p>
+
+        <input type="number" id="guess"
+        placeholder="Son kiriting">
+
+        <button onclick="checkNumber()">Tekshirish</button>
+
+        <h3 id="message">Omad! 😊</h3>
+
+        <p>Urinishlar: <span id="count">0</span></p>
+
+        <button class="restart" onclick="restartGame()">
+            Qayta boshlash
+        </button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
